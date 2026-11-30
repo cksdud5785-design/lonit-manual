@@ -11,10 +11,10 @@
 <link href=".." rel="prev"/>
 <link href="../02-architecture/" rel="next"/>
 <link href="../assets/images/favicon.png" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.6" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.8.1" name="generator"/>
 <title>5분 빠른 시작 - Lonit 매뉴얼</title>
-<link href="../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
-<link href="../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
+<link href="../assets/stylesheets/main.57a0d79d.min.css" rel="stylesheet"/>
+<link href="../assets/stylesheets/palette.fb2fffe2.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Pretendard:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
 <style>:root{--md-text-font:"Pretendard";--md-code-font:"JetBrains Mono"}</style>
@@ -49,196 +49,6 @@
 <meta content="#4f46e5" name="theme-color"/>
 <meta content="#4f46e5" name="msapplication-TileColor"/>
 <meta content="Lonit" property="article:author"/>
-<!-- Lonit chat inline fallback: renders even if external widget assets fail or are cached. -->
-<style id="lonit-inline-chat-fallback-style">
-    #lonit-inline-chat-launcher {
-      position: fixed !important;
-      right: 22px !important;
-      bottom: 22px !important;
-      z-index: 2147483647 !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 8px !important;
-      min-height: 48px !important;
-      padding: 0 17px !important;
-      border: 1px solid rgba(255, 255, 255, 0.25) !important;
-      border-radius: 999px !important;
-      background: linear-gradient(135deg, #4f46e5 0%, #8b5cf6 52%, #ec4899 100%) !important;
-      color: #fff !important;
-      box-shadow: 0 18px 48px -18px rgba(79, 70, 229, 0.95), 0 0 0 1px rgba(79, 70, 229, 0.12) !important;
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
-      font-size: 14px !important;
-      font-weight: 800 !important;
-      line-height: 1 !important;
-      cursor: pointer !important;
-      visibility: visible !important;
-      opacity: 1 !important;
-    }
-    #lonit-inline-chat-launcher::after {
-      content: "";
-      position: absolute;
-      top: -2px;
-      right: -2px;
-      width: 11px;
-      height: 11px;
-      border: 2px solid #fff;
-      border-radius: 999px;
-      background: #34d399;
-      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
-    }
-    #lonit-inline-chat-panel {
-      position: fixed !important;
-      right: 22px !important;
-      bottom: 84px !important;
-      z-index: 2147483646 !important;
-      width: min(370px, calc(100vw - 32px)) !important;
-      overflow: hidden !important;
-      border: 1px solid rgba(79, 70, 229, 0.16) !important;
-      border-radius: 18px !important;
-      background: #fff !important;
-      box-shadow: 0 24px 70px -28px rgba(24, 24, 27, 0.5), 0 10px 28px -16px rgba(79, 70, 229, 0.55) !important;
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
-      color: #18181b !important;
-    }
-    #lonit-inline-chat-panel[hidden] { display: none !important; }
-    #lonit-inline-chat-panel header {
-      padding: 16px 16px 14px !important;
-      background: linear-gradient(135deg, #4f46e5 0%, #8b5cf6 52%, #ec4899 100%) !important;
-      color: #fff !important;
-    }
-    #lonit-inline-chat-panel strong {
-      display: block !important;
-      margin: 0 0 5px !important;
-      color: #fff !important;
-      font-size: 16px !important;
-      font-weight: 900 !important;
-    }
-    #lonit-inline-chat-panel p {
-      margin: 0 !important;
-      color: rgba(255, 255, 255, 0.84) !important;
-      font-size: 13px !important;
-      line-height: 1.55 !important;
-    }
-    #lonit-inline-chat-panel .lonit-inline-chat-body {
-      padding: 14px !important;
-      display: grid !important;
-      gap: 10px !important;
-    }
-    #lonit-inline-chat-panel .lonit-inline-chat-bubble {
-      padding: 12px 13px !important;
-      border-radius: 14px !important;
-      background: #f5f3ff !important;
-      color: #3730a3 !important;
-      font-size: 13px !important;
-      font-weight: 700 !important;
-      line-height: 1.55 !important;
-    }
-    #lonit-inline-chat-panel .lonit-inline-chat-actions {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      gap: 8px !important;
-    }
-    #lonit-inline-chat-panel button,
-    #lonit-inline-chat-panel a {
-      appearance: none !important;
-      border: 0 !important;
-      border-radius: 999px !important;
-      padding: 9px 12px !important;
-      background: #4f46e5 !important;
-      color: #fff !important;
-      font: inherit !important;
-      font-size: 12px !important;
-      font-weight: 800 !important;
-      text-decoration: none !important;
-      cursor: pointer !important;
-    }
-    #lonit-inline-chat-panel button[data-lonit-inline-close] {
-      background: #f4f4f5 !important;
-      color: #52525b !important;
-    }
-    @media screen and (max-width: 768px) {
-      #lonit-inline-chat-launcher { right: 14px !important; bottom: 14px !important; }
-      #lonit-inline-chat-panel { right: 14px !important; bottom: 76px !important; }
-    }
-  </style>
-<script id="lonit-inline-chat-fallback-script">
-    (function () {
-      "use strict";
-      var VERSION = "2026-06-27-inline-visible-v4";
-
-      function onReady(fn) {
-        if (document.readyState === "loading") {
-          document.addEventListener("DOMContentLoaded", fn, { once: true });
-        } else {
-          fn();
-        }
-      }
-
-      function ensureInlineChat() {
-        if (document.getElementById("lonit-inline-chat-launcher")) return;
-
-        var launcher = document.createElement("button");
-        launcher.id = "lonit-inline-chat-launcher";
-        launcher.type = "button";
-        launcher.setAttribute("data-lonit-inline-fallback", VERSION);
-        launcher.setAttribute("aria-controls", "lonit-inline-chat-panel");
-        launcher.setAttribute("aria-expanded", "false");
-        launcher.innerHTML = "💬 Lonit 채팅";
-
-        var panel = document.createElement("section");
-        panel.id = "lonit-inline-chat-panel";
-        panel.hidden = true;
-        panel.setAttribute("data-lonit-inline-fallback", VERSION);
-        panel.setAttribute("aria-label", "Lonit 채팅 fallback 패널");
-        panel.innerHTML = [
-          "<header>",
-          "  <strong>Lonit 가이드 채팅</strong>",
-          "  <p>매뉴얼을 보면서 궁금한 점을 빠르게 정리할 수 있어요.</p>",
-          "</header>",
-          "<div class='lonit-inline-chat-body'>",
-          "  <div class='lonit-inline-chat-bubble'>스마트스토어 · 쿠팡 · 가격 정책 · 주문 CS 질문을 남겨주세요.</div>",
-          "  <div class='lonit-inline-chat-actions'>",
-          "    <a href='mailto:support@lonit.kr?subject=Lonit%20%EC%B1%84%ED%8C%85%20%EB%AC%B8%EC%9D%98'>문의 메일 보내기</a>",
-          "    <button type='button' data-lonit-inline-close>닫기</button>",
-          "  </div>",
-          "</div>"
-        ].join("");
-
-        launcher.addEventListener("click", function () {
-          var primary = document.getElementById("lonit-chat-root");
-          var primaryLauncher = document.querySelector(".lonit-chat-launcher");
-          var open = panel.hidden;
-
-          if (primary) {
-            primary.classList.add("is-open", "lonit-chat-force-open");
-          }
-          if (primaryLauncher) {
-            primaryLauncher.hidden = false;
-            primaryLauncher.removeAttribute("hidden");
-            primaryLauncher.setAttribute("aria-expanded", "true");
-          }
-
-          panel.hidden = !open;
-          launcher.setAttribute("aria-expanded", String(open));
-        });
-
-        panel.addEventListener("click", function (event) {
-          if (event.target && event.target.matches("[data-lonit-inline-close]")) {
-            panel.hidden = true;
-            launcher.setAttribute("aria-expanded", "false");
-          }
-        });
-
-        document.body.appendChild(panel);
-        document.body.appendChild(launcher);
-      }
-
-      onReady(function () {
-        window.setTimeout(ensureInlineChat, 250);
-        window.setTimeout(ensureInlineChat, 1200);
-      });
-    })();
-  </script>
 </head>
 <body data-md-color-accent="custom" data-md-color-primary="custom" data-md-color-scheme="default" dir="ltr">
 <input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
@@ -434,6 +244,17 @@
 
       </a>
 </li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../publication/">
+        
+  
+  
+    
+  
+  매뉴얼 원본과 저작권
+
+      </a>
+</li>
 </ul>
 </div>
 </nav>
@@ -529,17 +350,17 @@
 <a class="md-nav__link" href="#2">
 <span class="md-ellipsis">
       
-        2. 마켓 계정 등록 (가장 중요)
+        2. 마켓 계정 연결
       
     </span>
 </a>
-<nav aria-label="2. 마켓 계정 등록 (가장 중요)" class="md-nav">
+<nav aria-label="2. 마켓 계정 연결" class="md-nav">
 <ul class="md-nav__list">
 <li class="md-nav__item">
-<a class="md-nav__link" href="#2-1-4">
+<a class="md-nav__link" href="#2-1">
 <span class="md-ellipsis">
       
-        2-1. 등록할 마켓 4가지
+        2-1. 마켓별 인증 정보 준비
       
     </span>
 </a>
@@ -548,7 +369,7 @@
 <a class="md-nav__link" href="#2-2-ip">
 <span class="md-ellipsis">
       
-        2-2. ⚠️ 서버 IP 등록 (필수)
+        2-2. 마켓별 허용 IP 확인
       
     </span>
 </a>
@@ -585,10 +406,10 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#3-2-12">
+<a class="md-nav__link" href="#3-2">
 <span class="md-ellipsis">
       
-        3-2. 지원 사이트 12곳
+        3-2. 소싱처 예시
       
     </span>
 </a>
@@ -641,7 +462,7 @@
 <a class="md-nav__link" href="#5-1">
 <span class="md-ellipsis">
       
-        5-1. 익스텐션 누르기
+        5-1. 상품 하나 수집하기
       
     </span>
 </a>
@@ -659,20 +480,20 @@
 </nav>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#6-4">
+<a class="md-nav__link" href="#6">
 <span class="md-ellipsis">
       
-        6. 4마켓 업로드
+        6. 첫 상품 등록
       
     </span>
 </a>
-<nav aria-label="6. 4마켓 업로드" class="md-nav">
+<nav aria-label="6. 첫 상품 등록" class="md-nav">
 <ul class="md-nav__list">
 <li class="md-nav__item">
 <a class="md-nav__link" href="#6-1">
 <span class="md-ellipsis">
       
-        6-1. 업로드 옵션
+        6-1. 판매할 마켓과 계정 선택
       
     </span>
 </a>
@@ -875,6 +696,18 @@
   </span>
 </a>
 </li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../publication/">
+<span class="md-ellipsis">
+    
+  
+    매뉴얼 원본과 저작권
+  
+
+    
+  </span>
+</a>
+</li>
 </ul>
 </nav>
 </div>
@@ -883,126 +716,41 @@
 <div class="md-content" data-md-component="content">
 <article class="md-content__inner md-typeset">
 <h1 id="5">5분 빠른 시작<a class="headerlink" href="#5" title="Permanent link">🔗</a></h1>
-<blockquote>
-<p><strong>목표</strong>: 가입 → 마켓 계정 등록 → 첫 상품 4마켓 업로드까지 한 번에.</p>
-</blockquote>
-<div class="admonition tip">
-<p class="admonition-title">🎯 이 챕터에서 배우는 것</p>
-<ul>
-<li>Lonit 가입 + 작업 공간 자동 생성 확인</li>
-<li>4마켓 API 키 발급 + IP 등록 (가장 막히는 부분)</li>
-<li>크롬 익스텐션 설치 + 12개 사이트 활용</li>
-<li>가격 정책 1개 만들고 첫 상품 4마켓 동시 업로드</li>
-</ul>
-</div>
-<p>이 챕터를 다 따라하면, 무신사에서 본 옷 한 벌이 스마트스토어·쿠팡·롯데온·11번가에 동시에 올라가 있습니다. 마켓 검수 정책에 따라 즉시 노출되는 마켓도 있고, 임시저장 → 승인요청 단계가 필요한 마켓도 있어요.</p>
-<div class="lonit-flow primary">
-<div class="flow-stage primary">
-<div class="flow-stage-title">🚀 5분 안에 끝내는 6단계</div>
-<ol class="flow-stage-steps">
-<li>👤 회원가입 + 작업 공간 확인</li>
-<li>🔑 4마켓 API 키 + 서버 IP 등록</li>
-<li>🌐 크롬 익스텐션 설치</li>
-<li>💰 가격 정책 1개 만들기 (마진/최소마진/단위)</li>
-<li>📦 첫 상품 수집 (무신사에서 익스텐션 클릭)</li>
-<li>🚀 4마켓 동시 업로드</li>
-</ol>
-</div>
-</div>
+<p>처음 시작하는 분은 아래 순서로 진행하세요. 첫 상품 하나를 원하는 마켓의 판매자 계정에 올리는 과정입니다.</p>
+<p><a href="#signup">회원가입</a> → <a href="#market-account">마켓 계정 연결</a> → <a href="#extension">확장 프로그램 설치</a> → <a href="#policy">가격 정책 설정</a> → <a href="#collect">상품 하나 수집</a> → <a href="#first-upload">첫 상품 등록</a></p>
 <hr/>
+<p><a name="signup"></a></p>
 <h2 id="1">1. 회원가입<a class="headerlink" href="#1" title="Permanent link">🔗</a></h2>
-<p><a href="https://lonit.kr">lonit.kr</a> 에서 이메일과 비밀번호로 가입합니다.</p>
-<figure>
-<p><img alt="Lonit 회원가입 화면" src="../assets/screenshots/signup-form.png" width="65%"/>
-</p>
-<figcaption>회원가입 화면 — 이름·이메일·비밀번호 + Google 계정 연동</figcaption>
-</figure>
-<p>이미 계정이 있다면 로그인:</p>
-<figure>
-<p><img alt="Lonit 로그인 화면" src="../assets/screenshots/login-page.png" width="65%"/>
-</p>
-<figcaption>로그인 화면 — Google 또는 이메일</figcaption>
-</figure>
+<p><a href="https://www.lonit.kr/signup">로닛 회원가입</a>에서 <strong>Google로 시작하기</strong>를 선택하거나 이름·이메일·비밀번호를 입력하고 <strong>회원가입</strong>을 누릅니다.</p>
+<p><img alt="로닛 회원가입 화면" src="../assets/screenshots/signup-form.png"/></p>
+<p>이미 가입했다면 <a href="https://www.lonit.kr/login">로닛 로그인</a>으로 이동하세요.</p>
+<p><img alt="로닛 로그인 화면" src="../assets/screenshots/login-page.png"/></p>
 <div class="admonition tip">
 <p class="admonition-title">💡 가입 직후 자동으로 생기는 것</p>
 <p>가입하면 Lonit이 자동으로 <strong>나만의 작업 공간</strong>을 만들어 줍니다. 이 공간 안에서 등록한 상품·계정·주문은 다른 셀러에게 절대 보이지 않습니다.</p>
 </div>
 <p>가입 후 처음 보이는 화면은 <strong>대시보드</strong>입니다. 여기서 모든 작업이 시작됩니다.</p>
 <hr/>
-<h2 id="2">2. 마켓 계정 등록 (가장 중요)<a class="headerlink" href="#2" title="Permanent link">🔗</a></h2>
-<p>대시보드 왼쪽 메뉴에서 <strong>설정 → 마켓 계정</strong> 으로 이동합니다.</p>
-<h3 id="2-1-4">2-1. 등록할 마켓 4가지<a class="headerlink" href="#2-1-4" title="Permanent link">🔗</a></h3>
-<table>
-<thead>
-<tr>
-<th>마켓</th>
-<th>필요한 것</th>
-<th>어디서 받나?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>스마트스토어</strong></td>
-<td>API 키 + 시크릿</td>
-<td>네이버 커머스 솔루션 → API 관리</td>
-</tr>
-<tr>
-<td><strong>쿠팡</strong></td>
-<td>Access Key + Secret Key</td>
-<td>쿠팡 Wing → 개발자 센터 → Open API</td>
-</tr>
-<tr>
-<td><strong>롯데온</strong></td>
-<td>API Key + 매장 ID</td>
-<td>롯데온 셀러센터 → API 인증</td>
-</tr>
-<tr>
-<td><strong>11번가</strong></td>
-<td>API Key</td>
-<td>11번가 셀러오피스 → 시스템 → 인증키</td>
-</tr>
-</tbody>
-</table>
-<h3 id="2-2-ip">2-2. ⚠️ 서버 IP 등록 (필수)<a class="headerlink" href="#2-2-ip" title="Permanent link">🔗</a></h3>
-<p>Lonit이 마켓 API를 호출할 때, 마켓 쪽에서 "허용된 IP만" 받아주는 곳이 있습니다. 다음 IP를 마켓 셀러센터에 미리 등록해 두세요.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>158.247.214.201
-</span></code></pre></div>
-<div class="admonition warning">
-<p class="admonition-title">IP 등록 안 하면?</p>
-<p>마켓 API 호출이 모두 실패합니다. 등록 후 마켓에 따라 1~24시간 적용 시간이 필요합니다. <strong>마켓 계정을 등록하기 전 IP부터 마켓 셀러센터에 추가</strong>하는 것을 권장합니다.</p>
-</div>
-<p>서버 IP는 <strong>설정 → 마켓 계정</strong> 페이지 상단 배너에서도 확인 가능합니다.</p>
-<div class="mermaid">sequenceDiagram
-    participant U as USER
-    participant M as MK 셀러센터
-    participant L as Lonit
-
-    U-&gt;&gt;M: 1. 서버 IP 158.247.214.201 등록
-    M--&gt;&gt;U: ✅ 등록 완료 (1~24시간 적용)
-    U-&gt;&gt;L: 2. API 키 받아서 입력
-    L-&gt;&gt;M: 3. 테스트 호출
-    M--&gt;&gt;L: ✅ 인증 성공
-</div>
+<p><a name="market-account"></a></p>
+<h2 id="2">2. 마켓 계정 연결<a class="headerlink" href="#2" title="Permanent link">🔗</a></h2>
+<p>로그인 후 상단의 <a href="https://www.lonit.kr/settings/accounts">마켓계정</a> → <strong>계정 추가</strong>를 누르고 첫 상품을 판매할 마켓을 선택하세요.</p>
+<h3 id="2-1">2-1. 마켓별 인증 정보 준비<a class="headerlink" href="#2-1" title="Permanent link">🔗</a></h3>
+<p><strong>새 마켓 계정 등록</strong> 화면에서 선택한 마켓의 필수 항목을 확인합니다. 예를 들어 스마트스토어는 스마트스토어 ID와 커머스 API 애플리케이션 ID·시크릿을 사용합니다. 쿠팡은 같은 업체의 Wing 로그인 ID, Access Key, Secret Key와 Vendor ID를 준비하세요.</p>
+<h3 id="2-2-ip">2-2. 마켓별 허용 IP 확인<a class="headerlink" href="#2-2-ip" title="Permanent link">🔗</a></h3>
+<p>마켓을 선택하면 <strong>이 계정 API 호출에 사용되는 서버 IP</strong> 안내가 표시됩니다. 해당 마켓의 안내에 따라 여기에 표시된 주소를 복사해 셀러센터의 API 허용 IP 목록에 등록하세요.</p>
 <h3 id="2-3">2-3. 등록 방법<a class="headerlink" href="#2-3" title="Permanent link">🔗</a></h3>
-<p>각 마켓별로 <strong>+ 계정 추가</strong> 버튼 → 받은 키를 입력 → <strong>연결 테스트</strong> 클릭.
-초록불(✅)이 뜨면 성공. 빨간불(❌)이면 키 또는 IP를 확인합니다.</p>
-<div class="admonition tip">
-<p class="admonition-title">📌 한 마켓에 여러 계정</p>
-<p>한 마켓에 여러 셀러 계정이 있어도 됩니다. 등록 시 <strong>계정 별명</strong>(예: "메인 스토어", "보조 스토어")만 다르게 주면 됩니다.</p>
-</div>
+<p>필수 정보를 입력하고 <strong>계정 등록</strong>을 누릅니다. 저장한 계정의 관리 화면에서 해당 마켓의 테스트 버튼을 눌러 결과를 확인하세요. 스마트스토어는 <strong>커머스 API Key 테스트</strong>, 쿠팡은 <strong>쿠팡 API 연결 테스트</strong>입니다.</p>
+<p>한 마켓에 여러 판매자 계정을 연결한다면 <strong>계정 별칭</strong>으로 구분해 두세요. 첫 상품을 업로드할 때 판매할 계정을 선택할 수 있습니다.</p>
 <hr/>
+<p><a name="extension"></a></p>
 <h2 id="3">3. 크롬 익스텐션 설치<a class="headerlink" href="#3" title="Permanent link">🔗</a></h2>
-<p>Lonit의 익스텐션은 <strong>상품을 수집하는 도구</strong>입니다. 무신사 같은 사이트의 상품 페이지를 열어 두고 익스텐션 버튼을 누르면 자동으로 정보를 가져옵니다.</p>
 <h3 id="3-1">3-1. 설치<a class="headerlink" href="#3-1" title="Permanent link">🔗</a></h3>
 <ol>
-<li>Lonit 대시보드 → <strong>익스텐션 다운로드</strong> 클릭</li>
-<li>ZIP 파일 압축 해제</li>
-<li>Chrome → <code>chrome://extensions/</code> 접속</li>
-<li>우측 상단 <strong>개발자 모드</strong> 켜기</li>
-<li><strong>압축해제된 확장 프로그램을 로드합니다</strong> → 압축 푼 폴더 선택</li>
-<li>끝. 브라우저 우측 상단에 Lonit 아이콘이 보이면 성공.</li>
+<li>Chrome에서 로닛에 로그인하고 상단의 <a href="https://www.lonit.kr/guide/extension">확장 프로그램</a>을 엽니다.</li>
+<li><strong>로닛 확장 프로그램 페이지 열기</strong>를 누르고 크롬 웹스토어에서 <strong>Chrome에 추가</strong> → <strong>확장 프로그램 추가</strong>를 선택합니다.</li>
+<li>로닛의 설치 안내 화면을 새로고침하고 상태를 확인합니다.</li>
 </ol>
-<h3 id="3-2-12">3-2. 지원 사이트 12곳<a class="headerlink" href="#3-2-12" title="Permanent link">🔗</a></h3>
+<h3 id="3-2">3-2. 소싱처 예시<a class="headerlink" href="#3-2" title="Permanent link">🔗</a></h3>
 <div class="mermaid">flowchart TB
     subgraph FASHION["👗 패션"]
         F1[무신사]
@@ -1028,8 +776,9 @@
     style SHOPPING fill:#dbeafe,stroke:#3b82f6
     style MISC fill:#fce7f3,stroke:#ec4899
 </div>
-<p>각 사이트의 상품 페이지에서 익스텐션을 누르면 <strong>상품명·가격·옵션·이미지·상세설명</strong>이 한 번에 Lonit으로 들어옵니다.</p>
+<p>소싱처마다 수집할 수 있는 범위가 다릅니다. <strong>상품수집</strong>에서 소싱처를 선택하면 사용할 수 있는 URL이나 검색어 형식을 확인할 수 있습니다.</p>
 <hr/>
+<p><a name="policy"></a></p>
 <h2 id="4-1">4. 가격 정책 1개 만들기<a class="headerlink" href="#4-1" title="Permanent link">🔗</a></h2>
 <p>상품 등록 전에 "<strong>얼마에 팔지</strong>" 규칙을 한 번 정해두면, 모든 상품에 자동 적용됩니다.</p>
 <h3 id="4-1_1">4-1. 정책이 하는 일<a class="headerlink" href="#4-1_1" title="Permanent link">🔗</a></h3>
@@ -1046,7 +795,7 @@
     style C fill:#dcfce7,stroke:#22c55e,stroke-width:2px
 </div>
 <h3 id="4-2">4-2. 첫 정책 만들기<a class="headerlink" href="#4-2" title="Permanent link">🔗</a></h3>
-<p>대시보드 → <strong>정책 → + 새 정책</strong> 으로 이동.</p>
+<p><a href="https://www.lonit.kr/policies">정책관리</a> → <strong>새 정책 생성</strong>을 누릅니다.</p>
 <table>
 <thead>
 <tr>
@@ -1083,27 +832,20 @@
 </tr>
 </tbody>
 </table>
-<p>저장하면 됩니다. 자세한 규칙은 <a href="../07-pricing/">7. 가격 정책</a> 참고.</p>
+<p><strong>마켓별 설정</strong>에서 사용할 마켓을 켜고 각 마켓의 <strong>업로드 계정</strong>을 선택한 뒤 <strong>생성</strong>을 누릅니다. 가격 규칙은 <a href="../07-pricing/">7. 가격 정책</a>에서 확인할 수 있습니다.</p>
 <div class="admonition note">
 <p class="admonition-title">📌 정책은 여러 개 가능</p>
 <p>카테고리별·마켓별로 다른 정책을 적용할 수도 있습니다. 일단은 <strong>기본 정책 1개</strong> 로 시작하세요.</p>
 </div>
 <hr/>
+<p><a name="collect"></a></p>
 <h2 id="5_1">5. 첫 상품 수집<a class="headerlink" href="#5_1" title="Permanent link">🔗</a></h2>
-<p><a href="https://www.musinsa.com">무신사</a> 에서 마음에 드는 상품 페이지를 엽니다.</p>
-<h3 id="5-1">5-1. 익스텐션 누르기<a class="headerlink" href="#5-1" title="Permanent link">🔗</a></h3>
-<p>상품 페이지에서 브라우저 우측 상단 <strong>Lonit 아이콘</strong> 클릭 → "이 상품 수집" 버튼.</p>
-<div class="mermaid">sequenceDiagram
-    participant B as 브라우저
-    participant E as EXT
-    participant L as Lonit
-
-    B-&gt;&gt;E: 상품 페이지 열림
-    E-&gt;&gt;E: 자동 파싱<br/>(이름·가격·옵션·이미지)
-    E-&gt;&gt;L: 수집 데이터 전송
-    L--&gt;&gt;B: ✅ "수집됨" 알림
-    Note over L: 잠시 후 [상품 목록]에<br/>자동으로 나타남
-</div>
+<h3 id="5-1">5-1. 상품 하나 수집하기<a class="headerlink" href="#5-1" title="Permanent link">🔗</a></h3>
+<ol>
+<li><a href="https://www.lonit.kr/collect">상품수집</a>에서 소싱처를 선택하고 안내된 형식의 URL 또는 검색어를 입력합니다.</li>
+<li><strong>세부 조건</strong>에서 <strong>전체 조회</strong>를 끈 상태로 <strong>수집 한도</strong>를 <code>1</code>로 설정하고 앞에서 만든 정책을 선택합니다.</li>
+<li><strong>필터 저장</strong>을 누른 뒤 아래 <strong>수집 이력</strong>의 해당 행에서 <strong>시작</strong>을 누릅니다. 수집이 끝나면 <a href="https://www.lonit.kr/products">상품관리</a>에서 상품을 확인합니다.</li>
+</ol>
 <h3 id="5-2">5-2. 카테고리 자동 매핑<a class="headerlink" href="#5-2" title="Permanent link">🔗</a></h3>
 <p>수집된 상품은 자동으로 <strong>4마켓의 카테고리에 매핑</strong>됩니다.</p>
 <ul>
@@ -1112,55 +854,16 @@
 </ul>
 <p>매핑이 잘못된 경우 [상품 상세] 화면에서 수동으로 바꿀 수 있습니다.</p>
 <hr/>
-<h2 id="6-4">6. 4마켓 업로드<a class="headerlink" href="#6-4" title="Permanent link">🔗</a></h2>
-<p>대시보드 → <strong>상품 목록</strong> → 방금 수집한 상품 → <strong>업로드</strong> 버튼.</p>
-<h3 id="6-1">6-1. 업로드 옵션<a class="headerlink" href="#6-1" title="Permanent link">🔗</a></h3>
-<table>
-<thead>
-<tr>
-<th>옵션</th>
-<th>의미</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>전체 마켓</td>
-<td>4개 마켓 동시 업로드</td>
-</tr>
-<tr>
-<td>선택한 마켓</td>
-<td>체크한 마켓만</td>
-</tr>
-<tr>
-<td>시뮬레이션</td>
-<td>실제 업로드 안 하고 검증만</td>
-</tr>
-</tbody>
-</table>
-<p>처음에는 <strong>시뮬레이션</strong>으로 한 번 돌려서 에러가 없는지 확인 → 그 다음 실제 업로드.</p>
+<p><a name="first-upload"></a></p>
+<h2 id="6">6. 첫 상품 등록<a class="headerlink" href="#6" title="Permanent link">🔗</a></h2>
+<h3 id="6-1">6-1. 판매할 마켓과 계정 선택<a class="headerlink" href="#6-1" title="Permanent link">🔗</a></h3>
+<ol>
+<li><a href="https://www.lonit.kr/products">상품관리</a>에서 방금 수집한 상품 한 개의 체크박스를 선택합니다.</li>
+<li><strong>마켓·계정 지정 업로드</strong>를 누르고 <strong>업로드할 마켓</strong>과 <strong>업로드할 계정</strong>을 선택합니다.</li>
+<li>상품과 판매 계정을 확인한 뒤 <strong>선택한 계정에 업로드</strong>를 누릅니다. 실제 등록을 요청하는 버튼입니다. 화면에 표시되는 접수 결과를 확인하세요.</li>
+</ol>
 <h3 id="6-2">6-2. 업로드 결과 확인<a class="headerlink" href="#6-2" title="Permanent link">🔗</a></h3>
-<div class="mermaid">flowchart TB
-    Click[업로드 버튼 클릭] --&gt; Q[업로드 큐]
-    Q --&gt; S{마켓별<br/>업로드 진행}
-
-    S --&gt;|병렬| N[스마트스토어]
-    S --&gt;|병렬| C[쿠팡]
-    S --&gt;|병렬| L[롯데온]
-    S --&gt;|병렬| E[11번가]
-
-    N --&gt; R{결과 집계}
-    C --&gt; R
-    L --&gt; R
-    E --&gt; R
-
-    R --&gt;|모두 ✅| OK[완료 알림]
-    R --&gt;|일부 ❌| W[경고 + 에러 메시지]
-
-    style OK fill:#dcfce7,stroke:#22c55e
-    style W fill:#fef3c7,stroke:#f59e0b
-</div>
-<p>각 마켓 업로드는 <strong>병렬로 동시에 진행</strong>됩니다. 마켓 API 응답·검수 정책에 따라 수십 초에서 수 분까지 걸릴 수 있어요. 한 마켓이 느려도 다른 마켓은 영향받지 않습니다.</p>
-<p>업로드 후 [활동 센터] 화면에서 결과를 확인할 수 있습니다.</p>
+<p><strong>작업 현황</strong>에서 업로드의 진행 상태와 결과를 확인합니다. 실제 판매 노출 시점은 마켓의 검수 절차에 따라 다를 수 있습니다.</p>
 <table>
 <thead>
 <tr>
@@ -1208,11 +911,11 @@
 <hr/>
 <div class="admonition success">
 <p class="admonition-title">📌 한 줄 요약</p>
-<p>가입 → IP 등록 → 4마켓 API 키 → 익스텐션 설치 → 정책 1개 → 첫 상품 수집 → 4마켓 업로드. <strong>막히면 IP 등록 또는 API 키를 가장 먼저 의심</strong>하세요.</p>
+<p>가입 → 마켓계정 연결 → 확장 프로그램 설치 → 가격 정책 설정 → 상품수집 → 상품관리에서 첫 상품 등록.</p>
 </div>
 <hr/>
 <h2 id="_1">다음 단계<a class="headerlink" href="#_1" title="Permanent link">🔗</a></h2>
-<p>이제 첫 상품을 4마켓에 올렸습니다. 다음으로 읽으면 좋은 챕터:</p>
+<p>첫 상품을 등록한 뒤에는 다음 챕터를 참고하세요.</p>
 <div class="lonit-cards">
 <a class="lonit-card" href="../04-market-strategy/">
 <span class="lonit-card-icon">🎯</span>
@@ -1234,6 +937,8 @@
 <p class="admonition-title">막혔어요</p>
 <p><a href="../08-troubleshooting/">트러블슈팅</a>에서 자주 발생하는 에러를 확인하거나, <code>support@lonit.kr</code> 로 문의 주세요.</p>
 </div>
+<hr/>
+<p>로닛 제작 글·도해 © 2026 오리온자리 · <a href="../publication/">매뉴얼 원본과 저작권</a> · <a href="https://github.com/cksdud5785-design/lonit-manual/blob/main/docs/01-getting-started.md">이 장의 공식 원본</a></p>
 </article>
 </div>
 <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
@@ -1248,9 +953,6 @@
 <div class="md-footer-meta md-typeset">
 <div class="md-footer-meta__inner md-grid">
 <div class="md-copyright">
-<div class="md-copyright__highlight">
-      Copyright © 2026 Lonit · 셀러를 위한 자동화
-    </div>
 </div>
 <div class="md-social">
 <a class="md-social__link" href="https://github.com/cksdud5785-design/lonit-manual" rel="noopener" target="_blank" title="매뉴얼 GitHub">
@@ -1267,8 +969,8 @@
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.tracking", "navigation.indexes", "navigation.instant", "toc.integrate", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.tooltips", "announce.dismiss"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
-<script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.tracking", "navigation.indexes", "navigation.instant", "toc.integrate", "search.highlight", "search.share", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.tooltips", "announce.dismiss"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+<script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
 <script type="module">import mermaid from "https://unpkg.com/mermaid@11.4.1/dist/mermaid.esm.min.mjs";
 mermaid.initialize({
     theme: (document.body.getAttribute('data-md-color-scheme') === 'slate') ? 'dark' : 'default',
