@@ -232,3 +232,7 @@ flowchart LR
 
 !!! question "막혔어요"
     [트러블슈팅](08-troubleshooting.md)에서 자주 발생하는 에러를 확인하거나, `support@lonit.kr` 로 문의 주세요.
+
+---
+
+로닛 제작 글·도해 © 2026 오리온자리 · [매뉴얼 원본과 저작권](publication.md) · [이 장의 공식 원본](https://github.com/cksdud5785-design/lonit-manual/blob/main/docs/01-getting-started.md)

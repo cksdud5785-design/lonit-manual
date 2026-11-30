@@ -17,3 +17,11 @@ Allow: /
 
 User-agent: bingbot
 Allow: /
+
+# 매뉴얼의 AI 학습용 수집에 대한 발행자의 의사
+User-agent: GPTBot
+User-agent: ClaudeBot
+Disallow: /assets/logo.svg
+Allow: /assets/
+Allow: /stylesheets/
+Disallow: /

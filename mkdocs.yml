@@ -78,6 +78,7 @@ nav:
   - 가격 정책: 07-pricing.md
   - 트러블슈팅: 08-troubleshooting.md
   - 용어 사전: 09-glossary.md
+  - 매뉴얼 원본과 저작권: publication.md
 
 # 확장 마크다운 문법
 markdown_extensions:
@@ -167,5 +168,3 @@ extra:
 
 extra_css:
   - stylesheets/extra.css
-
-copyright: Copyright &copy; 2026 Lonit · 셀러를 위한 자동화

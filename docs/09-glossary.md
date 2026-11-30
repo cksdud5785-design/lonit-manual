@@ -191,3 +191,7 @@ Lonit과 비슷한 일을 하는 다른 SaaS 도구. [3. T사와 비교](03-vs-o
 </a>
 
 </div>
+
+---
+
+로닛 제작 글·도해 © 2026 오리온자리 · [매뉴얼 원본과 저작권](publication.md) · [이 장의 공식 원본](https://github.com/cksdud5785-design/lonit-manual/blob/main/docs/09-glossary.md)
