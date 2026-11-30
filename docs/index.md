@@ -195,3 +195,7 @@ hide:
 ✨ Lonit은 1인 셀러도 4마켓을 동시에 운영할 수 있게 만드는 자동화 도구입니다.<br>
 질문이나 제안은 <code>support@lonit.kr</code> 로 보내주세요.
 </p>
+
+---
+
+로닛 제작 글·도해 © 2026 오리온자리 · [매뉴얼 원본과 저작권](publication.md) · [이 장의 공식 원본](https://github.com/cksdud5785-design/lonit-manual/blob/main/docs/index.md)

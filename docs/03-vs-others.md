@@ -307,3 +307,7 @@ T사에서 자주 쓰던 메뉴가 Lonit에서 어디 있는지:
 </a>
 
 </div>
+
+---
+
+로닛 제작 글·도해 © 2026 오리온자리 · [매뉴얼 원본과 저작권](publication.md) · [이 장의 공식 원본](https://github.com/cksdud5785-design/lonit-manual/blob/main/docs/03-vs-others.md)
