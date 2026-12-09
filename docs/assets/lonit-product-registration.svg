@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="576" viewBox="0 0 560 576" role="img" aria-labelledby="registration-title registration-desc" id="lonit-product-registration-root">
+            <title id="registration-title">상품 수집부터 마켓 등록 결과 확인까지</title>
+            <desc id="registration-desc">상품 수집 후 등록 전 점검을 합니다. 검증을 통과하면 선택한 마켓에 등록을 요청하고 결과를 확인합니다. 기존 등록과 겹치거나 확인이 필요하면 보류 사유와 기존 상품·옵션을 확인합니다.</desc>
+            <defs>
+      <style>#lonit-product-registration-root { color-scheme: light;
+      --paper: #ffffff;
+      --surface: #fafafa;
+      --ink: #18181b;
+      --muted: #52525b;
+      --accent: #4338ca;
+      --accent-tint: #eef2ff;
+      font-family: "Pretendard Variable", Pretendard, "Malgun Gothic", "Noto Sans KR", sans-serif; }
+      #lonit-product-registration-root .node { fill: var(--paper); stroke: var(--muted); stroke-width: 1.35; }
+      #lonit-product-registration-root .decision { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.65; }
+      #lonit-product-registration-root .connector { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+      #lonit-product-registration-root .caption { fill: var(--ink); font-weight: 700; font-size: 17px; text-anchor: middle; }
+      #lonit-product-registration-root .detail { fill: var(--muted); font-size: 13px; text-anchor: middle; }
+      #lonit-product-registration-root .branch { fill: var(--muted); font-size: 13px; font-weight: 700; }
+      #lonit-product-registration-root .result { fill: var(--surface); }</style>
+              <marker id="lonit-product-registration-registration-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+                <path d="M0 0 L8 4 L0 8 Z" fill="#52525b"/>
+              </marker>
+            </defs>
+
+            <rect width="560" height="576" rx="8" fill="#ffffff" aria-hidden="true"/>
+
+            <g aria-hidden="true">
+              <line class="connector" x1="180" y1="72" x2="180" y2="108" marker-end="url(#lonit-product-registration-registration-arrow)"/>
+              <line class="connector" x1="180" y1="176" x2="180" y2="212" marker-end="url(#lonit-product-registration-registration-arrow)"/>
+              <line class="connector" x1="304" y1="272" x2="364" y2="272" marker-end="url(#lonit-product-registration-registration-arrow)"/>
+              <line class="connector" x1="180" y1="332" x2="180" y2="384" marker-end="url(#lonit-product-registration-registration-arrow)"/>
+              <line class="connector" x1="180" y1="452" x2="180" y2="488" marker-end="url(#lonit-product-registration-registration-arrow)"/>
+              <rect x="312" y="245" width="44" height="19" fill="#ffffff"/>
+              <text class="branch" x="334" y="259" text-anchor="middle">보류</text>
+              <rect x="188" y="346" width="84" height="24" fill="#ffffff"/>
+              <text class="branch" x="191" y="363">통과</text>
+            </g>
+
+            <g>
+              <rect class="node" x="64" y="24" width="232" height="48" rx="24"/>
+              <text class="caption" x="180" y="54">상품 수집</text>
+            </g>
+            <g>
+              <rect class="node" x="64" y="108" width="232" height="68" rx="6"/>
+              <text class="caption" x="180" y="136">등록 전 점검</text>
+              <text class="detail" x="180" y="157">카테고리 · 가격 · 이미지 · 옵션</text>
+            </g>
+            <g>
+              <polygon class="decision" points="180,212 304,272 180,332 56,272"/>
+              <text class="caption" x="180" y="268">등록해도 되나요?</text>
+              <text class="detail" x="180" y="290">입력값과 기존 등록 확인</text>
+            </g>
+            <g>
+              <rect class="node" x="364" y="224" width="176" height="96" rx="6"/>
+              <text class="caption" x="452" y="253">보류 사유 확인</text>
+              <text class="detail" x="452" y="277">누락된 설정을 보완하거나</text>
+              <text class="detail" x="452" y="296">기존 상품·옵션을 확인</text>
+            </g>
+            <g>
+              <rect class="node" x="64" y="384" width="232" height="68" rx="6"/>
+              <text class="caption" x="180" y="412">마켓 등록 요청</text>
+              <text class="detail" x="180" y="433">선택한 마켓으로 전송</text>
+            </g>
+            <g>
+              <rect class="node result" x="56" y="488" width="248" height="64" rx="32"/>
+              <text class="caption" x="180" y="515">마켓별 결과 확인</text>
+              <text class="detail" x="180" y="535">등록 상태와 처리 메시지 확인</text>
+            </g>
+          </svg>

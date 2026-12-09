@@ -122,6 +122,10 @@ flowchart LR
 
 ## 4. 등록 흐름 (Upload)
 
+[![수집한 상품을 점검한 뒤 선택한 마켓에 등록을 요청하고 결과를 확인합니다. 등록이 보류되면 누락된 설정 또는 기존 상품과 옵션을 확인합니다.](assets/lonit-product-registration.svg)](assets/lonit-product-registration.svg)
+
+중복 의심으로 보류되면 다시 등록하기 전에 기존 마켓 상품과 옵션을 먼저 확인하세요.
+
 ```mermaid
 flowchart TB
     Pre[사전 검증] --> Pre1[정책 매핑 OK?]
